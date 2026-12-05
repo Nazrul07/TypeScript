@@ -1,0 +1,55 @@
+# TypeScript Mastery Journey
+
+A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (5.8–6.0+).
+
+> **Current Focus:** Stage 1 — Foundations (`1.1 TypeScript vs JavaScript Mental Model`)
+
+---
+
+## Topic Tracker & Summaries
+
+### Stage 1: Foundations
+| # | Topic | Status | Key Takeaways / Summary |
+| :--- | :--- | :--- | :--- |
+| 1.1 | TypeScript vs JavaScript Mental Model (Compile-Time Checker & Type Erasure) | In Progress | *Pending completion* |
+| 1.2 | Installation & Running TS (Node native type stripping vs `tsc`, `tsx`, `npm` setup) | Upcoming | — |
+| 1.3 | `tsconfig.json` & `strict: true` Family (`noImplicitAny`, `strictNullChecks`, `useUnknownInCatchVariables`, `noUncheckedIndexedAccess`) | Upcoming | — |
+| 1.4 | Primitives, Type Inference & `any` vs `unknown` | Upcoming | — |
+| 1.5 | Arrays, Tuples & Object Shapes (`readonly`, optional `?`) | Upcoming | — |
+| 1.6 | Functions, Return Types, `void` vs `never` | Upcoming | — |
+| 1.7 | `type` Aliases vs `interface` (Structural Typing & Excess Property Checks) | Upcoming | — |
+| P1 | **Project 1:** Typed CLI Task Manager | Upcoming | — |
+
+### Stage 2: Intermediate TypeScript
+| # | Topic | Status | Key Takeaways / Summary |
+| :--- | :--- | :--- | :--- |
+| 2.1 | Union (`\|`), Intersection (`&`) & Literal Types | Upcoming | — |
+| 2.2 | Type Narrowing & Control Flow Analysis (`typeof`, `in`, `instanceof`, truthiness) | Upcoming | — |
+| 2.3 | Discriminated Unions & Exhaustiveness Checking (`never`) | Upcoming | — |
+| 2.4 | User-Defined Type Guards (`param is Type`) & Assertion Functions | Upcoming | — |
+| 2.5 | `enum` vs `as const` Objects (and `--erasableSyntaxOnly`) | Upcoming | — |
+| 2.6 | Classes, Access Modifiers (`public`/`private`/`protected`/`readonly`), Inheritance & `implements` | Upcoming | — |
+| 2.7 | ESM Modules, `async`/`await`, Promises & Typing `fetch()` REST APIs | Upcoming | — |
+| P2 | **Project 2:** Typed API Client Library | Upcoming | — |
+
+### Stage 3: Advanced TypeScript
+| # | Topic | Status | Key Takeaways / Summary |
+| :--- | :--- | :--- | :--- |
+| 3.1 | Generics (`<T>`) & Constraints (`extends`) | Upcoming | — |
+| 3.2 | Type Operators: `keyof`, `typeof`, Indexed Access (`T[K]`) | Upcoming | — |
+| 3.3 | Built-in Utility Types (`Partial`, `Required`, `Readonly`, `Pick`, `Omit`, `Record`, `ReturnType`, `Parameters`, `Awaited`) | Upcoming | — |
+| 3.4 | `satisfies` Operator & `as const` Assertions | Upcoming | — |
+| 3.5 | Mapped Types & Template Literal Types | Upcoming | — |
+| 3.6 | Conditional Types & `infer` | Upcoming | — |
+| 3.7 | Function Overloads, `.d.ts` Declaration Files & Module Augmentation | Upcoming | — |
+| 3.8 | Branded / Nominal Types & Advanced Compiler Options | Upcoming | — |
+| P3 | **Project 6:** Advanced TypeScript Developer Utility Library | Upcoming | — |
+
+### Stage 4: Professional TypeScript Engineering & Interview Prep
+| # | Topic | Status | Key Takeaways / Summary |
+| :--- | :--- | :--- | :--- |
+| 4.1 | Runtime Schema Validation with **Zod** | Upcoming | — |
+| 4.2 | Functional Error Handling & Discriminated `Result<T, E>` Patterns | Upcoming | — |
+| 4.3 | Unit Testing Strictly-Typed Code with **Vitest** | Upcoming | — |
+| 4.4 | Type-Safe Forms, Architecture, Refactoring & Code Reviews | Upcoming | — |
+| 4.5 | Mock Junior TypeScript Developer Interviews & Drills | Upcoming | — |
