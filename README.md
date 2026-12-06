@@ -1,6 +1,6 @@
 # TypeScript Mastery Journey
 
-A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (5.8–6.0+).
+A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (6.0–7.0) on Node.js 24.
 
 > **Current Focus:** Stage 1 — Foundations (`1.2 Installation & Running TS`)
 
@@ -13,7 +13,7 @@ A structured, hands-on record of topics, mental models, and projects covered whi
 | :--- | :--- | :--- | :--- |
 | 1.1 | TypeScript vs JavaScript Mental Model (Compile-Time Checker & Type Erasure) | Done | TS checks types at compile time like `g++`, then erases types before V8 runs plain JS (0 runtime cost; external JSON/API data still needs runtime checks). |
 | 1.2 | Installation & Running TS (Node native type stripping vs `tsc`, `tsx`, `npm` setup) | Upcoming | — |
-| 1.3 | `tsconfig.json` & `strict: true` Family (`noImplicitAny`, `strictNullChecks`, `useUnknownInCatchVariables`, `noUncheckedIndexedAccess`) | Upcoming | — |
+| 1.3 | `tsconfig.json` & `strict: true` Family (TS 6+ defaults, `nodenext`, `verbatimModuleSyntax`, `erasableSyntaxOnly`, strict flags) | Upcoming | — |
 | 1.4 | Primitives, Type Inference & `any` vs `unknown` | Upcoming | — |
 | 1.5 | Arrays, Tuples & Object Shapes (`readonly`, optional `?`) | Upcoming | — |
 | 1.6 | Functions, Return Types, `void` vs `never` | Upcoming | — |
@@ -43,7 +43,7 @@ A structured, hands-on record of topics, mental models, and projects covered whi
 | 3.6 | Conditional Types & `infer` | Upcoming | — |
 | 3.7 | Function Overloads, `.d.ts` Declaration Files & Module Augmentation | Upcoming | — |
 | 3.8 | Branded / Nominal Types & Advanced Compiler Options | Upcoming | — |
-| P3 | **Project 6:** Advanced TypeScript Developer Utility Library | Upcoming | — |
+| P3 | **Project 3:** Advanced TypeScript Developer Utility Library | Upcoming | — |
 
 ### Stage 4: Professional TypeScript Engineering & Interview Prep
 | # | Topic | Status | Key Takeaways / Summary |
