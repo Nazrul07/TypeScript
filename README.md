@@ -2,7 +2,7 @@
 
 A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (5.8–6.0+).
 
-> **Current Focus:** Stage 1 — Foundations (`1.1 TypeScript vs JavaScript Mental Model`)
+> **Current Focus:** Stage 1 — Foundations (`1.2 Installation & Running TS`)
 
 ---
 
@@ -11,7 +11,7 @@ A structured, hands-on record of topics, mental models, and projects covered whi
 ### Stage 1: Foundations
 | # | Topic | Status | Key Takeaways / Summary |
 | :--- | :--- | :--- | :--- |
-| 1.1 | TypeScript vs JavaScript Mental Model (Compile-Time Checker & Type Erasure) | In Progress | *Pending completion* |
+| 1.1 | TypeScript vs JavaScript Mental Model (Compile-Time Checker & Type Erasure) | Done | TS checks types at compile time like `g++`, then erases types before V8 runs plain JS (0 runtime cost; external JSON/API data still needs runtime checks). |
 | 1.2 | Installation & Running TS (Node native type stripping vs `tsc`, `tsx`, `npm` setup) | Upcoming | — |
 | 1.3 | `tsconfig.json` & `strict: true` Family (`noImplicitAny`, `strictNullChecks`, `useUnknownInCatchVariables`, `noUncheckedIndexedAccess`) | Upcoming | — |
 | 1.4 | Primitives, Type Inference & `any` vs `unknown` | Upcoming | — |
