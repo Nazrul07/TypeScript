@@ -1,0 +1,24 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (5.8–6.0+).",
+  "main": "01.01 Test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nazrul07/TypeScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Nazrul07/TypeScript/issues"
+  },
+  "homepage": "https://github.com/Nazrul07/TypeScript#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
