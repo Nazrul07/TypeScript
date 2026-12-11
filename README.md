@@ -2,7 +2,7 @@
 
 A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (6.0–7.0) on Node.js 24.
 
-> **Current Focus:** Stage 1 — Foundations (`1.4 Primitives, Type Inference & any vs unknown`)
+> **Current Focus:** Stage 1 — Foundations (`1.5 Arrays, Tuples & Object Shapes`)
 
 ---
 
@@ -14,7 +14,7 @@ A structured, hands-on record of topics, mental models, and projects covered whi
 | 1.1 | TypeScript vs JavaScript Mental Model (Compile-Time Checker & Type Erasure) | Done | TS checks types at compile time like `g++`, then erases types before V8 runs plain JS (0 runtime cost; external JSON/API data still needs runtime checks). |
 | 1.2 | Installation & Running TS (Node native type stripping vs `tsc`, `tsx`, `npm` setup) | Done | Node 24 strips types & runs `.ts` without checking them; install `typescript` locally (`-D` devDependency) and run `npx tsc --noEmit` to type-check without emitting `.js` (`tsx` is the modern runner for older Node / watch mode). |
 | 1.3 | `tsconfig.json` & `strict: true` Family (TS 6+ defaults, `nodenext`, `verbatimModuleSyntax`, `erasableSyntaxOnly`, strict flags) | Done | `tsconfig.json` locks shared project rules; `strict: true` enables `noImplicitAny`, `strictNullChecks`, and `useUnknownInCatchVariables`; `noUncheckedIndexedAccess` guards out-of-bounds array reads (`T \| undefined`); `verbatimModuleSyntax` + `erasableSyntaxOnly` enforce Node 24 compatibility. |
-| 1.4 | Primitives, Type Inference & `any` vs `unknown` | Upcoming | — |
+| 1.4 | Primitives, Type Inference & `any` vs `unknown` | Done | Lowercase primitives (`number`, `string`, `boolean`, `bigint`); TS infers local variables (`let` widens, `const` locks to literal); `any` disables checking & poisons types, while `unknown` forces `typeof`/`instanceof` narrowing before use. |
 | 1.5 | Arrays, Tuples & Object Shapes (`readonly`, optional `?`) | Upcoming | — |
 | 1.6 | Functions, Return Types, `void` vs `never` | Upcoming | — |
 | 1.7 | `type` Aliases vs `interface` (Structural Typing & Excess Property Checks) | Upcoming | — |
