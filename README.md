@@ -2,7 +2,7 @@
 
 A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (6.0–7.0) on Node.js 24.
 
-> **Current Focus:** Stage 1 — Foundations (`1.5 Arrays, Tuples & Object Shapes`)
+> **Current Focus:** Stage 1 — Foundations (`1.6 Functions, Return Types, void vs never`)
 
 ---
 
@@ -15,7 +15,7 @@ A structured, hands-on record of topics, mental models, and projects covered whi
 | 1.2 | Installation & Running TS (Node native type stripping vs `tsc`, `tsx`, `npm` setup) | Done | Node 24 strips types & runs `.ts` without checking them; install `typescript` locally (`-D` devDependency) and run `npx tsc --noEmit` to type-check without emitting `.js` (`tsx` is the modern runner for older Node / watch mode). |
 | 1.3 | `tsconfig.json` & `strict: true` Family (TS 6+ defaults, `nodenext`, `verbatimModuleSyntax`, `erasableSyntaxOnly`, strict flags) | Done | `tsconfig.json` locks shared project rules; `strict: true` enables `noImplicitAny`, `strictNullChecks`, and `useUnknownInCatchVariables`; `noUncheckedIndexedAccess` guards out-of-bounds array reads (`T \| undefined`); `verbatimModuleSyntax` + `erasableSyntaxOnly` enforce Node 24 compatibility. |
 | 1.4 | Primitives, Type Inference & `any` vs `unknown` | Done | Lowercase primitives (`number`, `string`, `boolean`, `bigint`); TS infers local variables (`let` widens, `const` locks to literal); `any` disables checking & poisons types, while `unknown` forces `typeof`/`instanceof` narrowing before use. |
-| 1.5 | Arrays, Tuples & Object Shapes (`readonly`, optional `?`) | Upcoming | — |
+| 1.5 | Arrays, Tuples & Object Shapes (`readonly`, optional `?`) | Done | `T[]` / `readonly T[]` for lists (`const` only blocks reassigning the variable, `readonly` blocks `.push()`/`arr[i]=`), fixed-length tuples `[string, number]`, and `{ readonly id: number; opt?: string }` object shapes (`: TYPE = VALUE`). |
 | 1.6 | Functions, Return Types, `void` vs `never` | Upcoming | — |
 | 1.7 | `type` Aliases vs `interface` (Structural Typing & Excess Property Checks) | Upcoming | — |
 | P1 | **Project 1:** Typed CLI Task Manager | Upcoming | — |
