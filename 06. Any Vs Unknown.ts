@@ -12,7 +12,7 @@ looseValue = 42; // Allowed: `any` accepts anything
 // console.log(looseValue.toUpperCase()); // 💥 TypeError: looseValue.toUpperCase is not a function
 
 // ⚠️ Virus effect: `any` silently infects strictly-typed variables!
-const brokenName: string = looseValue; // No TS error, even though it's actually 42!
+const brokenName: string = looseValue; // No TS error, even though it's actually number(42)!
 console.log("1) `any` virus -> brokenName is actually a:", typeof brokenName, "| value:", brokenName);
 
 // ============================================================
