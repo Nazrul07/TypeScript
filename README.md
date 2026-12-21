@@ -2,7 +2,7 @@
 
 A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (6.0–7.0) on Node.js 24.
 
-> **Current Focus:** Stage 1 — Foundations (`Project 1: Typed CLI Task Manager`)
+> **Current Focus:** Stage 2 — Intermediate TypeScript (`2.1 Union, Intersection & Literal Types`)
 
 ---
 
@@ -18,7 +18,7 @@ A structured, hands-on record of topics, mental models, and projects covered whi
 | 1.5 | Arrays, Tuples & Object Shapes (`readonly`, optional `?`) | Done | `T[]` / `readonly T[]` for lists (`const` only blocks reassigning the variable, `readonly` blocks `.push()`/`arr[i]=`), fixed-length tuples `[string, number]`, and `{ readonly id: number; opt?: string }` object shapes (`: TYPE = VALUE`). |
 | 1.6 | Functions, Return Types, `void` vs `never` | Done | Optional (`?`) params are `T \| undefined` and must follow required params; default (`=`) params infer type & are never `undefined`; explicit `: ReturnType` catches bad returns inside the function; `void` returns normally with no value, while `never` never returns (throws/loops forever) and aids control-flow narrowing. |
 | 1.7 | `type` Aliases vs `interface` (Structural Typing & Excess Property Checks) | Done | `type` aliases any type (`=` / `&`); `interface` describes object shapes (`extends` / declaration merging); TS uses structural ("shape") typing rather than C++ nominal typing, with Excess Property Checks catching typos on fresh object literals. |
-| P1 | **Project 1:** Typed CLI Task Manager | In Progress | *Building incrementally (`projects/p01-cli-task-manager/`)* |
+| P1 | **Project 1:** Typed CLI Task Manager | Done | Built 4-module strictly-typed Node 24 CLI (`types.ts`, `manager.ts`, `storage.ts`, `index.ts`) with zero `any`, `unknown` JSON validation, `readonly` immutable state, and 8 passing Vitest unit tests. |
 
 ### Stage 2: Intermediate TypeScript
 | # | Topic | Status | Key Takeaways / Summary |
