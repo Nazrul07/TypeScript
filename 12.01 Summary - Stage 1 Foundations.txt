@@ -1,0 +1,86 @@
+====================================================================
+STAGE 1: TYPESCRIPT FOUNDATIONS — QUICK MEMORIZATION SUMMARY (1.1–1.7)
+====================================================================
+
+1.1 MENTAL MODEL & TYPE ERASURE (Files: 01, 01.01)
+--------------------------------------------------
+- TypeScript = JavaScript + compile-time type checker (like g++ checking
+  types before running).
+- Syntax: types go AFTER a colon `:` -> `score: number`, `): number`.
+- TYPE ERASURE: All TS types are stripped away before V8 runs.
+  * 0 runtime overhead (0 bytes, 0 ms).
+  * TS CANNOT check runtime API / JSON.parse() data — validate external
+    data at runtime manually (or with Zod in Stage 4).
+
+1.2 RUNNING TS: `node` vs `tsc` (File: 02)
+------------------------------------------
+- `node file.ts` (Node 24): ONLY strips types and runs JS — DOES NOT CHECK TYPES!
+- `npx.cmd tsc --noEmit`: Real type checker (checks whole project, creates no .js).
+- `npm install -D typescript`: Install locally as a devDependency (`-D`) so
+  every teammate uses the exact same TS version (never needed by end users).
+- `tsx`: Fast third-party TS runner for older Node (< 22) or watch mode.
+
+1.3 `tsconfig.json` & STRICT SAFETY FLAGS (Files: 03, 04)
+---------------------------------------------------------
+- `tsconfig.json` = saved compiler rulebook for the whole repo (like g++ flags).
+- `"strict": true` (default in TS 6/7) enables:
+  * `noImplicitAny`: Every function parameter must have an explicit type.
+  * `strictNullChecks`: Forces `if (x !== null)` before using `T | null`.
+  * `useUnknownInCatchVariables`: `catch (err)` is `unknown` -> check
+    `if (err instanceof Error)` before reading `err.message`.
+- `"noUncheckedIndexedAccess": true`: `arr[i]` is `T | undefined` -> stops
+  out-of-bounds crashes.
+- `"types": []` (TS 6/7 default): Add `npm install -D @types/node` +
+  `"types": ["node"]` when using Node APIs (`node:fs`, `process`).
+- `"verbatimModuleSyntax": true`: Use `import type { ... }` for type imports.
+- `"erasableSyntaxOnly": true`: Blocks non-erasable TS (like classic `enum`)
+  so code stays 100% compatible with Node 24 native type-stripping.
+
+1.4 PRIMITIVES, INFERENCE & `any` vs `unknown` (Files: 05, 06, 06.01)
+---------------------------------------------------------------------
+- Core primitives (ALWAYS lowercase): `number`, `string`, `boolean`, `bigint`,
+  `null`, `undefined`.
+- Type Inference (like C++ `auto`):
+  * Let TS infer initialized locals: `let x = 10;` -> `number`.
+  * `let role = "admin"` infers `string`; `const role = "admin"` infers `"admin"`.
+  * ALWAYS annotate: function parameters & uninitialized variables (`let w: string;`).
+- `any` vs `unknown` (TOP INTERVIEW QUESTION!):
+  * `any` = turns OFF type checking; silently infects other variables (`let s: string = anyVal`).
+  * `unknown` = safe mystery box; accepts any value, BLOCKS all operations/assignments
+    until narrowed with `typeof` or `instanceof`.
+  * Trap (06.01): Reassigning `safeVal = "hi"` does NOT unlock `: unknown` —
+    you MUST guard with `if (typeof safeVal === "string")`.
+
+1.5 ARRAYS, TUPLES & OBJECT SHAPES (Files: 07, 07.01, 08, 08.01, 08.02)
+-----------------------------------------------------------------------
+- Arrays: `number[]` or `Array<number>` (type empty arrays explicitly: `const a: string[] = []`).
+- `const` vs `readonly` (Trap 07.01):
+  * `const arr = [1, 2]` blocks `arr = [...]`, STILL allows `arr[0] = 9` & `arr.push(3)`.
+  * `readonly number[]` blocks element edits AND `.push()` (accepts any length).
+- Tuples: fixed length + exact type per slot -> `readonly [string, number]`.
+- Object Shapes:
+  * Keep `name : TYPE = VALUE` separate! (Trap 08.01)
+  * `readonly id: number` -> read-only property.
+  * `discount?: number` -> optional property; reading it gives `number | undefined`.
+  * Trap (08.02): `-` / `+` run BEFORE `??` -> ALWAYS wrap `(x ?? 0)` in parentheses!
+
+1.6 FUNCTIONS, `void` vs `never` (Files: 09, 10)
+------------------------------------------------
+- Optional param (`note?: string`): `string | undefined`; MUST come AFTER required params.
+- Default param (`qty = 1`): infers `number`, caller may omit, NEVER `undefined`.
+- Explicit `): ReturnType`: catches wrong returns immediately inside the function.
+- `void` vs `never`:
+  * `void` = finishes normally, returns no useful value (like C++ `void`).
+  * `never` = NEVER finishes normally (always throws or infinite loop; like C++ `[[noreturn]]`).
+    TS uses `: never` on error helpers to narrow types right after the call!
+
+1.7 `type` vs `interface` & STRUCTURAL TYPING (Files: 11, 12)
+-------------------------------------------------------------
+- `type` (uses `=`): aliases ANYTHING (primitives, unions, tuples, objects); extends via `&`.
+- `interface` (no `=`): OBJECT shapes only; extends via `extends`; supports declaration merging.
+- Structural Typing ("Duck Typing") vs C++ Nominal Typing:
+  * TS checks SHAPE, not type name (`Coordinate` works where `Point` is expected).
+  * Passing an existing variable with extra properties -> ALLOWED.
+  * Passing a FRESH object literal directly with extra properties -> BLOCKED
+    (Excess Property Check catches typos like `biio` instead of `bio`).
+====================================================================

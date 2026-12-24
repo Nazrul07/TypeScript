@@ -4,7 +4,8 @@
   "description": "A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (5.8–6.0+).",
   "main": "01.01 Test.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
   },
   "repository": {
     "type": "git",
@@ -19,6 +20,8 @@
   },
   "homepage": "https://github.com/Nazrul07/TypeScript#readme",
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
