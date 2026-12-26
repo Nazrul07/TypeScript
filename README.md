@@ -2,7 +2,7 @@
 
 A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (6.0–7.0) on Node.js 24.
 
-> **Current Focus:** Stage 2 — Intermediate TypeScript (`2.1 Union, Intersection & Literal Types`)
+> **Current Focus:** Stage 2 — Intermediate TypeScript (`2.2 Type Narrowing & Control Flow Analysis`)
 
 ---
 
@@ -23,7 +23,7 @@ A structured, hands-on record of topics, mental models, and projects covered whi
 ### Stage 2: Intermediate TypeScript
 | # | Topic | Status | Key Takeaways / Summary |
 | :--- | :--- | :--- | :--- |
-| 2.1 | Union (`\|`), Intersection (`&`) & Literal Types | Upcoming | — |
+| 2.1 | Union (`\|`), Intersection (`&`) & Literal Types | Done | Union `\|` ("OR") allows one of several types (requires narrowing before type-specific ops); Literal Unions lock values to exact menus (`"low" \| "high"`) with autocomplete; Intersection `&` ("AND") merges object shapes (conflicting types collapse to `never`). |
 | 2.2 | Type Narrowing & Control Flow Analysis (`typeof`, `in`, `instanceof`, truthiness) | Upcoming | — |
 | 2.3 | Discriminated Unions & Exhaustiveness Checking (`never`) | Upcoming | — |
 | 2.4 | User-Defined Type Guards (`param is Type`) & Assertion Functions | Upcoming | — |
