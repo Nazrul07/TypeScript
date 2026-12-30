@@ -2,7 +2,7 @@
 
 A structured, hands-on record of topics, mental models, and projects covered while mastering modern TypeScript (6.0–7.0) on Node.js 24.
 
-> **Current Focus:** Stage 2 — Intermediate TypeScript (`2.3 Discriminated Unions & Exhaustiveness Checking`)
+> **Current Focus:** Stage 2 — Intermediate TypeScript (`Mini Task 1: Practice 2.1–2.3` before `2.4 Type Guards`)
 
 ---
 
@@ -25,7 +25,7 @@ A structured, hands-on record of topics, mental models, and projects covered whi
 | :--- | :--- | :--- | :--- |
 | 2.1 | Union (`\|`), Intersection (`&`) & Literal Types | Done | Union `\|` ("OR") allows one of several types (requires narrowing before type-specific ops); Literal Unions lock values to exact menus (`"low" \| "high"`) with autocomplete; Intersection `&` ("AND") merges object shapes (conflicting types collapse to `never`). |
 | 2.2 | Type Narrowing & Control Flow Analysis (`typeof`, `in`, `instanceof`, truthiness) | Done | `typeof` for primitives (watch `typeof null === "object"`); `!== undefined` when `0`/`""` are valid; `"prop" in obj` for plain object unions; `instanceof` for runtime classes only (check child before parent, e.g. `HttpError` before `Error`). |
-| 2.3 | Discriminated Unions & Exhaustiveness Checking (`never`) | Upcoming | — |
+| 2.3 | Discriminated Unions & Exhaustiveness Checking (`never`) | Done | Tag every union variant with a shared literal discriminant (`status` / `kind`) to block impossible states; add `default: assertNever(x)` (`value: never`) so `tsc` catches any forgotten `switch` case at compile time. |
 | 2.4 | User-Defined Type Guards (`param is Type`) & Assertion Functions | Upcoming | — |
 | 2.5 | `enum` vs `as const` Objects (and `--erasableSyntaxOnly`) | Upcoming | — |
 | 2.6 | Classes, Access Modifiers (`public`/`private`/`protected`/`readonly`), Inheritance & `implements` | Upcoming | — |
